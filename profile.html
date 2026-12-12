@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Me</title>
+  </head>
+  <body>
+    <header>
+      <h1>John Matthew Tanchingco</h1>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>About me</h2>
+        <p>
+          Hi! I'm a student studying Information Technology. I enjoy learning
+          how the web works and I'm building my first accessible web pages
+          with semantic HTML5.
+        </p>
+        <img src="647522ef-d527-495b-b220-1c43504a81cb.jpeg" alt="Me in a gray beanie and plaid jacket taking a selfie with two companions on a tree-lined path in autumn" width="300">
+
+        <h2>What I like</h2>
+        <ul>
+          <li>Building websites</li>
+          <li>Competing in Video Games</li>
+          <li>Listening to Music</li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <h2>Contact me</h2>
+        <form>
+          <p>
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" required>
+          </p>
+
+          <p>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+          </p>
+
+          <fieldset>
+            <legend>Preferred contact</legend>
+            <label><input type="radio" name="c" value="email"> Email</label>
+            <label><input type="radio" name="c" value="phone"> Phone</label>
+          </fieldset>
+
+          <p>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+          </p>
+
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 John Matthew Tanchingco</p>
+    </footer>
+  </body>
+</html>
